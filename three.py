@@ -1,6 +1,6 @@
-name = "Pandu"
+name = "Pandu ranga reddy"
 age = 21
-department = "CSE"
+department = "CSE(AIML)"
 
 print("Name:", name)
 print("Age:", age)
